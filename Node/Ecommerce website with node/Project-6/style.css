@@ -1,0 +1,231 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.nav-item{
+    position: relative;
+}
+.nav-link::after{
+    content: "";
+    position: absolute;
+    height: 3px;
+    left: 0px;
+    bottom: -3px;
+    background-color: #000;
+    border-radius: 10px;
+    width: 0%;
+    transition: .5s;
+}
+.nav-link:hover::after{
+    width: 100%;
+}
+.active::after{
+    content: "";
+    position: absolute;
+    height: 3px;
+    left: 0px;
+    bottom: -3px;
+    background-color: #000;
+    border-radius: 10px;
+    width: 100%;
+}
+nav form .shopping .fa{
+    position: relative;
+    font-size: 20px;
+    cursor: pointer;
+}
+nav form .shopping .fa span{
+    position: absolute;
+    top: -14px;
+    font-size: 10px;
+    border: 2px solid white;
+    left: 15px;
+    border-radius: 40%;
+}
+.hero-cont{
+    background-image: url(images/img5.png);
+    height: 100vh;
+    background-repeat: no-repeat;
+    /* background-position: center; */
+}
+.hero-card{
+    background: transparent;
+    border: none;
+    border-radius: 0px;
+}
+.card{
+    border: none;
+}
+.prod{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: max-content;
+}
+.prod-row .card .card-img{
+    background: #f1f1f1;
+}
+.prod-1{
+    grid-column: span 1;
+    width: auto;
+}
+.prod-2{
+    grid-row: span 2;
+    width: auto;
+}
+.prod-3{
+    grid-column: span 1;
+    grid-row: span 2;
+    width: auto;
+}
+.prod-4{
+    width: auto;
+}
+.prod-5{
+    grid-row: span 1;
+    width: auto;
+}
+.prod-6{
+    grid-row: span 1;
+    width: auto;
+}
+.animate__animated{
+    animation-iteration-count: 2;
+    animation-duration: 5s;
+}
+.cart-btn{
+    position: relative;
+    width: max-content;
+    padding: 0;
+    padding-bottom: 5px;
+}
+.cart-btn::before{
+    content: "- ";
+}
+.cart-btn:hover::before{
+    display: none;
+}
+.cart-btn::after{
+    content: '';
+    height: 3px;
+    border-radius: 100px;
+    width: 100%;
+    background: #000;
+    position: absolute;
+    border-radius: 100px;
+    left: 0;
+    bottom: 3px;
+}
+.cart-btn:hover::after{
+    width: 100%;
+}
+@media (min-width:300px) and (max-width: 767px) {
+    .prod-row{
+        grid-template-columns: repeat(1, 1fr);
+        gap: 2%;
+    }
+    .prod-1{
+        grid-column: span 1;
+        grid-row: span 1;
+        width: auto;
+    }
+    .prod-2{
+        grid-row: span 1;
+    }
+    .prod-3{
+        grid-row: span 1;
+    }
+}
+footer .card{
+    background: transparent;
+    color: #808080;
+}
+.footer .card a,
+.last p,
+.features .card-text p{
+    text-decoration: none;
+    color: #808080;
+    transition: .5s;
+}
+.footer .card a:hover,
+.last p:hover,
+.features .card-top h5:hover{
+    color: #b1b0b0;
+    cursor: pointer;
+    transition: .5s;
+}
+.last .quick a{
+    text-decoration: none;
+    color: #fff;
+    transition: .5s;
+    position: relative;
+}
+.last .quick a::after{
+    content: "";
+    width: 0%;
+    position: absolute;
+    border-radius: 100px;
+    left: 0;
+    bottom: -3px;
+    background-color: #fff;
+    height: 3px;
+    transition: .5s;
+}
+.last .quick a:hover::after{
+    width: 100%;
+}
+.last .quick a:hover{
+    color: #808080;
+}
+.last{
+    display: grid;
+    grid-template-columns: 4fr 1fr;
+}
+.fa-chevron-up{
+    color: #fff;
+    background-color: #808080;
+    position: fixed;
+    bottom: 5%;
+    right: 3%;
+}
+
+/* about page styling */
+
+.hero-about{
+    background: linear-gradient(#b1b0b09f, #b1b0b068),  url(images/img8.png);
+    height: max-content;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+.rating .col .card progress{
+    color: #101010;
+    width: 100%;
+    height: 4px;
+    border-radius: 100px;
+}
+.rating .col .card progress::-webkit-progress-bar{
+    background-color: #808080;
+    border-radius: 100px;
+}
+.rating .col .card progress::-webkit-progress-value{
+    background-color: #000;
+    border-radius: 100px;
+}
+.brands img{
+    width: 500px;
+    height: 200px;
+}
+.brands .img-cont{
+    padding: 2rem;
+    overflow: scroll;
+    display: flex;
+    justify-content: space-between;
+    gap: 5rem;
+    /* box-shadow: inset 5px 5px 10px #808080,
+    inset -5px -5px 10px #808080; */
+}
+.brands .img-cont::-webkit-scrollbar{
+    display: none;
+}

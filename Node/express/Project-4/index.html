@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Project4 - Coffee shop☕</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="/fontawesome-free-6.4.2-web/css/all.css" />
+  </head>
+  <body>
+    <div class="overflow-x-hidden">
+      <!-- NAVBAR -->
+      <nav class="navbar navbar-expand-lg fixed-top bg-dark text-light mb-5">
+        <div class="container">
+          <a class="navbar-brand text-light fw-lighter fs-3" href="#"><i>🍵Coffee</i></a>
+
+          <div class="cause d-flex align-items-center gap-2 ms-auto">
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+              <ul class="navbar-nav mb-2 mb-lg-0 d-flex gap-3 align-items-center">
+                <li class="nav-item">
+                  <a class="nav-link text-light active pb-0" aria-current="page" href="#">Home</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link text-light pb-0" href="#">Product</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link text-light pb-0" href="#">About</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link text-light pb-0" href="#">Shop</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link text-light pb-0" href="#">Contact</a>
+                </li>
+              </ul>
+              <a href="./signup.html"> <input type="button" class="btn text-light px-3 pb-2 ms-2" value="Signup"/></a>
+            </div>
+            <input type="search" class="nav-search d-none border-0" id="search-input">
+            <i class="fa fa-search p-2 text-light" id="search"></i>
+          </div>
+          <button class="navbar-toggler bg-light ms-3" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+        </div>
+      </nav>
+
+      <!-- HERO SECTION -->
+      <section class="herosection pt-lg-5 py-5 bg-dark w-100">
+        <div class="container mt-lg-4">
+          <div class="row d-flex justify-content-between">
+            <div class="col col-lg-6 col-md-6 col-12 pt-lg-5 mt-lg-3">
+              <div class="card m-0 pt-5 p-3 bg-transparent text-light">
+                <div class="card-title">
+                  <p style="color: orangered">Get started</p>
+                  <h3>Find the best coffee for you</h3>
+                </div>
+                <p
+                  class="card-text w-lg-50"
+                  style="font-family: monospace; margin-top: -15px"
+                >
+                  Have a good time at any time with your coffee
+                </p>
+                <button
+                  class="btn text-capitalize hero-btn w-50 text-light mt-2"
+                >
+                  Shop now
+                </button>
+              </div>
+            </div>
+            <div class="col col-lg-5 col-md-6 col-12">
+              <div class="img-fluid p-0">
+                <img src="images/img1.jpeg" alt="" class="img-fluid" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FILTER SECTION -->
+      <section class="filter bg-dark">
+        <div class="container pb-5">
+          <div class="row">
+            <div class="col col-12 col-md-12 col-12">
+              <div class="card bg-transparent text-light">
+                <h3 class="card-title">Grab your first coffee this morning</h3>
+                <div class="card-btn d-lg-flex gap-lg-4 d-grid gap-md-3 mt-2">
+                  <button class="mt-2 mt-lg-0 w-75 w-lg-50 btn text-light">
+                    <i class="fa fa-filter me-2"></i>Filter
+                  </button>
+                  <button class="mt-2 mt-lg-0 w-75 w-lg-50 btn text-light">
+                    Expresso
+                  </button>
+                  <button class="mt-2 mt-lg-0 w-75 w-lg-50 btn text-light">
+                    Cappucino
+                  </button>
+                  <button class="mt-2 mt-lg-0 w-75 w-lg-50 btn text-light">
+                    Lucce
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PRODUCT SECTION -->
+      <section class="product">
+        <div class="container pb-5">
+          <div class="row pro-row">
+            <div
+              class="col col-lg-6 col-md-6 col-12 d-flex align-items-center justify-content-center"
+            >
+              <div class="card bg-transparent w-75">
+                <img
+                  src="images/img1.jpeg"
+                  alt=""
+                  class="img-fluid w-50 h-75"
+                />
+                <div class="card-text prod-text px-3 pt-5 bg-light">
+                  <div
+                    class="d-flex justify-content-between align-items-center pt-lg-5"
+                  >
+                    <div class="text">
+                      <h3>Expresso</h3>
+                      <p class="text-secondary">Expresso</p>
+                    </div>
+                    <p><i class="fa fa-star me-2 text-warning"></i>4.5</p>
+                  </div>
+                  <div class="card-bottom d-flex justify-content-between">
+                    <h3 class="card-price fw-bold">$6.94</h3>
+                    <p
+                      class="plus d-grid place-items-center justify-content-center text-center p-2"
+                    >
+                      <i class="fa fa-plus text-light"></i>
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              class="col col-lg-6 col-md-6 col-12 d-flex align-items-center justify-content-center"
+            >
+              <div class="card prod-card bg-transparent w-75">
+                <img
+                  src="images/img1.jpeg"
+                  alt=""
+                  class="img-fluid w-50 h-75"
+                />
+                <div class="card-text prod-text px-3 pt-5 bg-light">
+                  <div
+                    class="d-flex justify-content-between align-items-center pt-lg-5"
+                  >
+                    <div class="text">
+                      <h3>Expresso</h3>
+                      <p class="text-secondary">Expresso</p>
+                    </div>
+                    <p><i class="fa fa-star me-2 text-warning"></i>4.5</p>
+                  </div>
+                  <div class="card-bottom d-flex justify-content-between">
+                    <h3 class="card-price fw-bold">$6.94</h3>
+                    <p
+                      class="plus d-grid place-items-center justify-content-center text-center p-2"
+                    >
+                      <i class="fa fa-plus text-light"></i>
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              class="col col-lg-6 col-md-6 col-12 d-flex align-items-center justify-content-center"
+            >
+              <div class="card prod-card bg-transparent w-75">
+                <img
+                  src="images/img1.jpeg"
+                  alt=""
+                  class="img-fluid w-50 h-75"
+                />
+                <div class="card-text prod-text px-3 pt-5 bg-light">
+                  <div
+                    class="d-flex justify-content-between align-items-center pt-lg-5"
+                  >
+                    <div class="text">
+                      <h3>Expresso</h3>
+                      <p class="text-secondary">Expresso</p>
+                    </div>
+                    <p><i class="fa fa-star me-2 text-warning"></i>4.5</p>
+                  </div>
+                  <div class="card-bottom d-flex justify-content-between">
+                    <h3 class="card-price fw-bold">$6.94</h3>
+                    <p
+                      class="plus d-grid place-items-center justify-content-center text-center p-2"
+                    >
+                      <i class="fa fa-plus text-light"></i>
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              class="col col-lg-6 col-md-6 col-12 d-flex align-items-center justify-content-center"
+            >
+              <div class="card prod-card bg-transparent w-75">
+                <img
+                  src="images/img1.jpeg"
+                  alt=""
+                  class="img-fluid w-50 h-75"
+                />
+                <div class="card-text prod-text px-3 pt-5 bg-light">
+                  <div
+                    class="d-flex justify-content-between align-items-center pt-lg-5"
+                  >
+                    <div class="text">
+                      <h3>Expresso</h3>
+                      <p class="text-secondary">Expresso</p>
+                    </div>
+                    <p><i class="fa fa-star me-2 text-warning"></i>4.5</p>
+                  </div>
+                  <div class="card-bottom d-flex justify-content-between">
+                    <h3 class="card-price fw-bold">$6.94</h3>
+                    <p
+                      class="plus d-grid place-items-center justify-content-center text-center p-2"
+                    >
+                      <i class="fa fa-plus text-light"></i>
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- DEALS SECTION -->
+      <section class="deals">
+        <div class="container">
+          <div class="row py-5">
+            <div class="col col-lg-12 col-md-12 col-12 pb-3">
+              <div class="card">
+                <h3 class="card-title">Today's deals</h3>
+              </div>
+            </div>
+            <div class="col col-lg-12 col-md-12 col-12 w-100 mt-4">
+              <div
+                class="deal-opt d-flex align-items-center justify-content-center mx-auto"
+              >
+                <abbr title="This is supposed to be a burger picture BTW!">
+                  <img src="images/img2.jpg" alt="..." class="img-fluid" />
+                </abbr>
+                <div class="deal-detail w-75 ps-4 pt-2">
+                  <h6 class="text-capitalize">
+                    big mac burger + fries + espresso
+                  </h6>
+                  <div class="d-flex align-items-cente">
+                    <h4 class="fw-bold fs-5">$15.60</h4>
+                    <p class="ms-4"><i class="fa fa-star me-2"></i>4.5</p>
+                  </div>
+                </div>
+                <p
+                  class="plus deal-plus d-grid place-items-center justify-content-center text-center p-2 h-50"
+                >
+                  <i class="fa fa-plus text-light"></i>
+                </p>
+              </div>
+            </div>
+            <div class="col col-lg-12 col-md-12 col-12 w-100 mt-4">
+              <div
+                class="deal-opt d-flex align-items-center justify-content-center mx-auto"
+              >
+                <abbr title="This is supposed to be a burger picture BTW!">
+                  <img src="images/img2.jpg" alt="..." class="img-fluid" />
+                </abbr>
+                <div class="deal-detail w-75 ps-4 pt-2">
+                  <h6 class="text-capitalize">
+                    big mac burger + fries + espresso
+                  </h6>
+                  <div class="d-flex align-items-cente">
+                    <h4 class="fw-bold fs-5">$15.60</h4>
+                    <p class="ms-4"><i class="fa fa-star me-2"></i>4.5</p>
+                  </div>
+                </div>
+                <p
+                  class="plus deal-plus d-grid place-items-center justify-content-center text-center p-2 h-50"
+                >
+                  <i class="fa fa-plus text-light"></i>
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- RATING SECTION -->
+      <section class="ratings my-5">
+        <div class="container pt-lg-5">
+          <div class="row">
+            <div class="col col-lg-12 col-md-12 col-12 mb-5">
+              <div class="card border-0 pb-3">
+                <h3 class="card-title text-capitalize">testimonials</h3>
+              </div>
+            </div>
+            <div class="col col-lg-4 col-md-6 col-12">
+              <div class="card test-card mt-md-5 mt-lg-0 text-center p-2">
+                <div class="card-img text-center">
+                  <img
+                    src="images/img3.png"
+                    class="img-fluid r-img w-25"
+                    alt="..."
+                  />
+                </div>
+                <div class="card-body">
+                  <h4 class="card-title">Lewandow</h4>
+                  <p class="card-text">
+                    Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+                    Magni cumque asperiores minima commodi maxime expedita quis
+                    iure sed delectus modi!
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="col col-lg-4 col-md-6 col-12">
+              <div class="card test-card mt-5 mt-lg-0 text-center p-2">
+                <div class="card-img text-center">
+                  <img
+                    src="images/img3.png"
+                    class="img-fluid r-img w-25"
+                    alt="..."
+                  />
+                </div>
+                <div class="card-body">
+                  <h4 class="card-title">Lewandow</h4>
+                  <p class="card-text">
+                    Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+                    Magni cumque asperiores minima commodi maxime expedita quis
+                    iure sed delectus modi!
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="col col-lg-4 col-md-6 col-12 mx-auto">
+              <div class="card test-card mt-5 mt-lg-0 text-center p-2">
+                <div class="card-img text-center">
+                  <img
+                    src="images/img3.png"
+                    class="img-fluid r-img w-25"
+                    alt="..."
+                  />
+                </div>
+                <div class="card-body">
+                  <h4 class="card-title">Lewandow</h4>
+                  <p class="card-text">
+                    Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+                    Magni cumque asperiores minima commodi maxime expedita quis
+                    iure sed delectus modi!
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- BLOG SECTION -->
+      <section class="blog w-100 h-100 py-5">
+        <div class="container pb-5">
+          <div class="row pb-5">
+            <div class="col col-lg-12 col-md-12 col-12">
+              <div
+                class="card border-0"
+                style="display: grid; grid-template-columns: 1fr 1fr"
+              >
+                <h3 class="card-title">Blog</h3>
+                <p class="text-secondary ms-auto">
+                  <a href="#" class="nav-link"
+                    ><svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 512 512"
+                      class="hand"
+                    >
+                      <path
+                        d="M448 128l-177.6 0c1 5.2 1.6 10.5 1.6 16l0 16 32 0 144 0c8.8 0 16-7.2 16-16s-7.2-16-16-16zM224 144c0-17.7-14.3-32-32-32c0 0 0 0 0 0l-24 0c-66.3 0-120 53.7-120 120l0 48c0 52.5 33.7 97.1 80.7 113.4c-.5-3.1-.7-6.2-.7-9.4c0-20 9.2-37.9 23.6-49.7c-4.9-9-7.6-19.4-7.6-30.3c0-15.1 5.3-29 14-40c-8.8-11-14-24.9-14-40l0-40c0-13.3 10.7-24 24-24s24 10.7 24 24l0 40c0 8.8 7.2 16 16 16s16-7.2 16-16l0-40 0-40zM192 64s0 0 0 0c18 0 34.6 6 48 16l208 0c35.3 0 64 28.7 64 64s-28.7 64-64 64l-82 0c1.3 5.1 2 10.5 2 16c0 25.3-14.7 47.2-36 57.6c2.6 7 4 14.5 4 22.4c0 20-9.2 37.9-23.6 49.7c4.9 9 7.6 19.4 7.6 30.3c0 35.3-28.7 64-64 64l-64 0-24 0C75.2 448 0 372.8 0 280l0-48C0 139.2 75.2 64 168 64l24 0zm64 336c8.8 0 16-7.2 16-16s-7.2-16-16-16l-48 0-16 0c-8.8 0-16 7.2-16 16s7.2 16 16 16l64 0zm16-176c0 5.5-.7 10.9-2 16l2 0 32 0c8.8 0 16-7.2 16-16s-7.2-16-16-16l-32 0 0 16zm-24 64l-40 0c-8.8 0-16 7.2-16 16s7.2 16 16 16l48 0 16 0c8.8 0 16-7.2 16-16s-7.2-16-16-16l-24 0z"
+                      />
+                    </svg>
+                    Visit blog page</a
+                  >
+                </p>
+              </div>
+            </div>
+            <div class="col col-lg-4 col-md-6 col-12 mt-4">
+              <div class="card blog-card p-3">
+                <h5 class="card-title text-capitalize fw-bold">
+                  new flavour🤩
+                </h5>
+                <p class="">
+                  Introducing our latest flavour💃🏾💃🏾💃🏾, we call it "lorem".
+                  Professionally prepared and tested, We made the G-O-A-T
+                  drink🧋😂. Super great taste😘 and affordable as always🤑.
+                  Come in and try it ...
+                </p>
+                <button class="btn text-light blog-btn">Read More</button>
+              </div>
+            </div>
+            <div class="col col-lg-4 col-md-6 col-12 mt-4">
+              <div class="card blog-card p-3">
+                <h5 class="card-title text-capitalize fw-bold">
+                  sponsored post🙂
+                </h5>
+                <p class="">
+                  Need a spot for some finger-licking deicacies?? Well search no
+                  more🤗as we bring right to you the best cafeteria to get your
+                  cup/pan-cakes, pastries, bread and a lot more to digest your
+                  coffee with ...
+                </p>
+                <button class="btn text-light blog-btn">Read More</button>
+              </div>
+            </div>
+            <div class="col col-lg-4 col-md-6 col-12 mt-4 mx-auto">
+              <div class="card blog-card p-3">
+                <h5 class="card-title text-capitalize fw-bold">
+                  new flavour🤩
+                </h5>
+                <p class="">
+                  Introducing our latest flavour💃🏾💃🏾💃🏾, we call it "lorem".
+                  Professionally prepared and tested, We made the G-O-A-T
+                  drink🧋😂. Super great taste😘 and affordable as always🤑.
+                  Come in and try it ...
+                </p>
+                <button class="btn text-light blog-btn">Read More</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!--FOOTER  -->
+      <footer class="bg-dark py-3">
+        <div class="container">
+          <div class="row">
+            <div
+              class="col col-lg-12 col-md-12 col-12 d-flex justify-content-between align-items-center"
+            >
+              <a class="text-light text-uppercase" href="#"><h4>Coffee</h4></a>
+              <ul
+                class="d-lg-flex gap-md-3 d-md-flex gap-md-3 d-grid align-items-center pt-2 gap-2"
+              >
+                <li>
+                  <a href="#">Privacy</a>
+                </li>
+                <li>
+                  <a href="#">Services</a>
+                </li>
+                <li>
+                  <a href="#">About Us</a>
+                </li>
+                <li>
+                  <a href="#">Information</a>
+                </li>
+                <li>
+                  <a href="#">Social Media</a>
+                </li>
+              </ul>
+              <div
+                class="d-grid d-lg-flex gap-lg-5 d-md-flex gap-md-3 align-items-center gap-3 brands"
+              >
+                <i class="fa-brands fa-2x fa-whatsapp"></i>
+                <i class="fa-brands fa-2x fa-facebook"></i>
+                <i class="fa-brands fa-2x fa-instagram"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </footer>
+
+      <div class="container">
+        <abbr title="View cart">
+          <p class="shop d-grid place-items-center justify-content-center text-center p-4" id="shop">
+            <i class="fa fa-shopping-cart fa-1x text-light"></i>
+          </p>
+        </abbr>
+      </div>
+
+      <div class="cart w-25 h-75 py-2" id="cart">
+        <div class="container">
+          <abbr title="Close cart" class="close"><i class="fa fa-x w-100 pb-2" id="closeCart"></i></abbr>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptates
+          magnam id odit temporibus iure quae. Excepturi at, architecto
+          perspiciatis, repudiandae eaque porro eius ipsa ratione labore, unde
+          impedit est id.
+        </div>
+      </div>
+    </div>
+
+   
+    <script src="Project-4.js"></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
+
+<!-- Sources: developer.mozilla.org (1) css-tricks.com (2) smashingmagazine.com (3) sitepoint.com (4)
+
+The clip-path property in CSS is used to create a clipping region that sets what part of an element should be shown. The polygon() function is used to create a custom clipping shape in the form of a polygon.
+
+In the given code, .tri{ clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%); }, the polygon() function is used to create a triangle shape as the clipping region. The four pairs of values passed to the polygon() function represent the coordinates of the vertices of the triangle.
+
+50% 0% represents the first vertex located at the horizontal center (50%) and top edge (0%) of the element.
+100% 50% represents the second vertex located at the right edge (100%) and vertical center (50%) of the element.
+50% 100% represents the third vertex located at the horizontal center (50%) and bottom edge (100%) of the element.
+0% 50% represents the fourth vertex located at the left edge (0%) and vertical center (50%) of the element.
+This will create a triangle shape that clips the element into a triangular shape. The part of the element that falls outside of this shape will be hidden.
+
+Note: The clip-path property is not supported in Internet Explorer.
+
+Is this conversation helpful so far?
+
+
+<div class="bg-dark tri" style="width: 100px; height: 100px;"></div>
+.tri{
+    clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+} -->

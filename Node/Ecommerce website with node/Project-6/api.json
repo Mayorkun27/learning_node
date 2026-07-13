@@ -1,0 +1,38 @@
+[
+    {
+        "id": "one",
+        "name": "Furniture 01",
+        "price": 4000,
+        "src": "images/img2.png"
+    },
+    {
+        "id": "two",
+        "name": "Furniture 02",
+        "price": 4000,
+        "src": "images/img16.png"
+    },
+    {
+        "id": "three",
+        "name": "Furniture 03",
+        "price": 4000,
+        "src": "images/img17.png"
+    },
+    {
+        "id": "four",
+        "name": "Furniture 04",
+        "price": 4000,
+        "src": "images/img3.png"
+    },
+    {
+        "id": "five",
+        "name": "Furniture 05",
+        "price": 4000,
+        "src": "images/img4.png"
+    },
+    {
+        "id": "six",
+        "name": "Furniture 06",
+        "price": 4000,
+        "src": "images/img5.png"
+    }
+]

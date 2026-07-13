@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aurora Admin Dashboard</title>
+    <!-- Online bootstarp linking -->
+    <!-- <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous"> -->
+
+    <!-- Offline bootstarp linking -->
+    <link rel="stylesheet" href="bootstrap-5.3.3-dist/css/bootstrap.min.css">
+
+
+    <link rel="stylesheet" href="admindash.css">
+    <link rel="stylesheet" href="adminresponsiveness.css">
+    <link rel="stylesheet" href="fontawesome-free-6.4.2-web/css/all.css">
+    
+</head>
+<body>
+
+    <section class="admin overflow-x-hidden">
+        <div class="contain">
+
+          <div class="col col-lg-2 col-md-2 col-2">
+            <div class="sidebar" id="sideBar">
+                <nav>
+                    <h1>
+                        <a href="index.html">AURORA</a>
+                        <span style="position: relative;">
+                            <i class="fa fa-bars" id="openNav"  style="position: absolute;"></i>
+                            <i class="fa fa-x" id="closeNav"  style="position: absolute;"></i>
+                        </span>
+                    </h1>
+                    <ul id="navList">
+                        <li class="current ms-0" id="dashboard">
+                            <abbr title="View Dashboard">
+                                <a href="#">
+                                    <i class="fa fa-grip"></i>
+                                    <span>dashboard</span>
+                                </a>
+                            </abbr>
+                        </li>
+                        <li class="ms-0" id="products">
+                            <abbr title="Products">
+                                <a href="#">
+                                    <i class="fa fa-box-archive"></i>
+                                    <span>products</span>
+                                </a>
+                            </abbr>
+                        </li>
+                        <li class="ms-0" id="orders">
+                            <abbr title="Orders">
+                                <a href="#">
+                                    <i class="fa fa-cart-arrow-down"></i>
+                                    <span>orders</span>
+                                </a>
+                            </abbr>
+                        </li>
+                        <li class="ms-0" id="customers">
+                            <abbr title="customers">
+                                <a href="#">
+                                    <i class="fa fa-users-viewfinder"></i>
+                                    <span>customers</span>
+                                </a>
+                            </abbr>
+                        </li>
+                        <li class="ms-0" id="sellers">
+                            <abbr title="Sellers">
+                                <a href="#">
+                                    <i class="fa fa-shop"></i>
+                                    <span>sellers</span>
+                                </a>
+                            </abbr>
+                        </li>
+                        <li class="ms-0" id="delievery">
+                            <abbr title="Delivery">
+                                <a href="#">
+                                    <i class="fa fa-truck-fast"></i>
+                                    <span>delivery</span>
+                                </a>
+                            </abbr>
+                        </li>
+                        <li class="ms-0" id="staffs">
+                            <abbr title="Staffs">
+                                <a href="#">
+                                    <i class="fa fa-user-tie"></i>
+                                    <span>staffs</span>
+                                </a>
+                            </abbr>
+                        </li>
+                        <li class="ms-0" id="support">
+                            <abbr title="Support">
+                                <a href="#">
+                                    <i class="fa fa-headset"></i>
+                                    <span>support</span>
+                                </a>
+                            </abbr>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+          </div>
+            
+          <div class="col col-10 ps-lg-2 ps-0 ps-md-2 mb-5">
+            <main id="main">
+                <nav>
+                    <div class="right">
+                        <input type="text" placeholder="Search your activities" name="Search"></input>
+                        <button class="btn" type="button"><i class="fa fa-search"></i></button>
+                    </div>
+                    <div class="left">
+                        <i class="fa d-none d-lg-block d-md-block fa-bell not-icon"><span></span></i>
+                        <i class="fa fa-ellipsis-v pe-2 d-block d-lg-none d-md-none"></i>
+                        <div class="d-flex align-items-center gap-2 davi">
+                            <h6 class="text-light fw-bold" id="username"></h6>
+                            <img src="images/img24.png" alt="..." class="img-fluid bg-warning pt-1" width="40px" height="30%" style="border-radius: 50%;">
+                        </div>
+                    </div>
+                </nav>
+
+                <div class="menu p-3 gap-4" style="display: none;">
+                    <div class="d-flex align-items-center justify-content-center gap-2 davi">
+                        <img src="images/img24.png" alt="..." class="img-fluid bg-warning pt-1" width="40px" height="30%" style="border-radius: 50%;">
+                        <h6 class="text-light fw-bold" id="username"></h6>
+                    </div>
+                    <div class="d-grid gap-3">
+                        <a href="#">
+                            <button class="rolll">
+                                <p class="m-0 p-0">Messages</p>
+                            </button>
+                        </a>
+                        <a href="#">
+                            <button class="rolll">
+                                <p class="m-0 p-0">Team Members</p>
+                            </button>
+                        </a>
+                    </div>
+                    <div class="d-grid gap-3">
+                        <button class="rolll2">
+                            <b class="m-0 p-0" id="username"></b>
+                            <p class="m-0 p-0" id="username">adelekeoluwamayokun27@gmail.com</p>
+                        </button>
+                        <a href="#">
+                            <button class="rolll">
+                                <p class="m-0 p-0">Settings</p>
+                            </button>
+                        </a>
+                        <a href="#">
+                            <button class="rolll">
+                                <p class="m-0 p-0">Manage account</p>
+                            </button>
+                        </a>
+                        <form action="http://localhost:2700/api/v1/aurora/logout" method="post">
+                            <button type="submit" class="rolll">
+                                <i class="fa fa-door-open"></i>
+                                <span>Logout</span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+                <div class="notification" style="display: none;">
+                    <ul class="d-grid gap-2">
+                        <li>
+                            <p class="notify-content m-0">New user Alert</p>
+                            <small class="notify-time">00:00</small>
+                        </li>
+                        <li>
+                            <p class="notify-content m-0">New order pending</p>
+                            <small class="notify-time">00:00</small>
+                        </li>
+                        <li>
+                            <p class="notify-content m-0">Product added successfully</p>
+                            <small class="notify-time">00:00</small>
+                        </li>
+                    </ul>
+                </div>
+
+                <header class="d-non">
+                    <div class="box box1">
+                        <div class="top four-top d-grid gap-1">
+                            <p>Earn of the Month</p>
+                            <h3>$405670.00</h3>
+                        </div>
+                        <i class="fa fa-2x fa-money-check-dollar"></i>
+                    </div>
+                    <div class="box box2">
+                        <div class="top four-top">
+                            <p>Earn growth 33%</p>
+                            <h3>$105491.00</h3>
+                        </div>
+                        <i class="fa fa-2x fa-chart-line"></i>
+                    </div>
+                    <div class="box box3">
+                        <div class="top four-top">
+                            <p>Conversion Rate</p>
+                            <h3>78.9%</h3>
+                        </div>
+                        <i class="fa fa-2x fa-recycle"></i>
+                    </div>
+                    <div class="box box4">
+                        <div class="top four-top">
+                            <p>Gross profit margin</p>
+                            <h3>38.05%</h3>
+                        </div>
+                        <i class="fa fa-2x fa-chart-column"></i>
+                    </div>
+                    <div class="box box5"></div>
+                    <div class="box box6">
+                        <div class="two-top d-flex justify-content-between align-items-center text-capitalize mb-3">
+                            <h3>order status</h3>
+                            <i class="fa fa-ellipsis"></i>
+                        </div>
+                        <div class="two-btom d-flex justify-content-between align-items-center gap-2">
+                            <div class="two-btom1 d-grid gap-1">
+                                <div class="two-btom1a text-capitalize d-grid">
+                                    <p>pending</p>
+                                    <h3>124</h3>
+                                </div>
+                                <div class="two-btom1b text-capitalize d-grid">
+                                    <p>completed</p>
+                                    <h3>2039</h3>
+                                </div>
+                            </div>
+                            <div class="two-btom2">
+                                <i class="fa fa-chart-pie fa-3x"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="box box7">
+                        <div class="sev-top d-flex text-capitalize justify-content-between">
+                            <div class="sev-top1">
+                                <p>orders this month</p>
+                                <h3>58</h3>
+                            </div>
+                            <button type="button" class="h-50 px-2">5.5%<i class="fa fa-arrow-down"></i></button>
+                        </div>
+                        <div class="sev-btom">
+                            <p><span>42 to goal</span><span>79%</span></p>
+                            <progress max="100" value="79"></progress>
+                        </div>
+                    </div>
+                    <div class="box box8">f</div>
+                    <div class="box box9">
+                        <table class="table table-dark table-striped table-hover">
+                            <thead>
+                                <tr>
+                                    <th scope="col" class="try">Img</th>
+                                    <th scope="col">Name</th>
+                                    <th scope="col">Email</th>
+                                    <th scope="col">Phone Number</th>
+                                    <th scope="col" class="try2">Date Joined</th>
+                                </tr>
+                            </thead>
+    
+                            <tbody  id="newUsers">
+                                
+                            </tbody>
+                        </table>
+                    </div>
+                </header>
+
+                <footer class="d-none">
+                    <h1>Products</h1>
+                    <table class="table table-dark table-striped table-hover">
+                        <thead>
+                            <tr>
+                                <th scope="col" class="try">order code</th>
+                                <th scope="col">no of products</th>
+                                <th scope="col">amount</th>
+                                <th scope="col">delievery status</th>
+                                <th scope="col" class="try2">payment status</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td class="code">30927-0510</td>
+                                <td>02</td>
+                                <td>$100.00</td>
+                                <td class="btns"><span class="p">pending</span></td>
+                                <td class="btns"><span class="un">unpaid</span></td>
+                            </tr>
+                            <tr>
+                                <td class="code">30927-0511</td>
+                                <td>12</td>
+                                <td>$20.00</td>
+                                <td class="btns"><span class="d">delievered</span></td>
+                                <td class="btns"><span class="paid">paid</span></td>
+                            </tr>
+                            <tr>
+                                <td class="code">30927-0512</td>
+                                <td>05</td>
+                                <td>$120.00</td>
+                                <td class="btns"><span class="p">pending</span></td>
+                                <td class="btns"><span class="un">unpaid</span></td>
+                            </tr>
+                            <tr>
+                                <td class="code">30927-0513</td>
+                                <td>06</td>
+                                <td>$90.00</td>
+                                <td class="btns"><span class="m">on the way</span></td>
+                                <td class="btns"><span class="p">pending</span></td>
+                            </tr>
+                            <tr>
+                                <td class="code">30927-0514</td>
+                                <td>14</td>
+                                <td>$50.00</td>
+                                <td class="btns"><span class="d">delievered</span></td>
+                                <td class="btns"><span class="paid">paid</span></td>
+                            </tr>
+                            <tr>
+                                <td class="code">30927-0515</td>
+                                <td>17</td>
+                                <td>$80.00</td>
+                                <td class="btns"><span class="r">refunded</span></td>
+                                <td class="btns"><span class="r">refunded</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </footer>
+
+                <section class="products d-none">
+                    <h3 class="text-center mb-3">Upload Products</h3>
+                    <form action="http://localhost:2700/api/v1/aurora/uploadProducts" class="w-75 mx-auto text-light d-grid gap-4">
+                        <label for="Product Name">Product Name</label>
+                        <input type="text" class="form-control" required id="Product Name" name="productName">
+
+                        <label for="Quantity">Quantity</label>
+                        <input type="number" min="0" class="form-control" required id="Quantity" name="productQuantity">
+                        
+                        <label for="Description">Description</label>
+                        <textarea id="Description" class="w-100 form-control" required name="productDescription"></textarea>
+                        
+                        <label for="Price">Price</label>
+                        <input type="number" class="form-control" required id="Price"  name="productPrice">
+                        
+                        <label for="Category">Category</label>
+                        <input type="text" class="form-control" required id="Category" name="productCategory">
+                        
+                        <label for="Product Image">Product Image</label>
+                        <input type="file" class="form-control" required id="Product Image" name="productImage">
+                        
+                        
+                        <button type="submit" class="btn w-50 mx-auto my-4">Upload</button>
+                    </form>
+                </section>
+            </main>
+          </div>
+        </div>
+    </section>
+
+
+    <script src="admindashboad.js"></script>
+    <!-- Online bootstarp linking -->
+    <!-- <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script> -->
+
+    <!-- Offline bootstarp linking -->
+    <script src="bootstrap-5.3.3-dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script>
+        const newUser = document.getElementById("newUsers")
+
+        axios.get("http://localhost:2700/api/v1/aurora/user")
+        .then((res) => {
+            let data = res.data
+            console.log(data);
+            data.forEach(data => {
+                newUser.innerHTML += `
+                <tr>
+                    <td><img src=""></td>
+                    <td>${data.Name}</td>
+                    <td class="w-50">${data.Email}</td>
+                    <td>${data.phoneNumber}</td>
+                    <td>${data.createdAt}</td>
+                </tr>
+            `
+            });
+        })
+        
+    </script>
+</body>
+</html>

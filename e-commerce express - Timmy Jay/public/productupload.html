@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Upload</title>
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    .container{
+        width: 400px;
+        height: 100vh;
+        margin: auto;
+        display: grid;
+        place-items: center;
+    }
+    .upload-form{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+    .upload-form div{
+        display: flex;
+        flex-direction: column;
+
+    }
+</style>
+<body>
+    <div class="container">
+        <div class="form-wrapper">
+            <form class="upload-form" action="http://localhost:9090/api/v1/product/upload" method="post" enctype="multipart/form-data">
+                <div>
+                    <label for="name">Product Name</label>
+                    <input required type="text" name="name" >
+                </div>
+                <div>
+                    <label for="name">Quantity</label>
+                    <input required type="number" name="quantity">
+                </div>
+                <div>
+                    <label for="name">Description</label>
+                    <textarea name="description" id="" cols="30" rows="10"></textarea>
+                </div>
+                <div>
+                    <label for="name">Price</label>
+                    <input required type="text" name="price">
+                </div>
+                <div>
+                    <label for="name">Category</label>
+                    <input required type="text" name="category">
+                </div>
+                <div>
+                    <label for="name">Image</label>
+                    <input required type="file" name="image">
+                </div>
+
+                <div>
+                    <button type="submit">Upload</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,126 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    text-align: center;
+    display: grid;
+    padding: 2rem 0;
+}
+
+div{
+    background: linear-gradient(to bottom, #d65c71, #d65c71);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    color: white;
+    width: 500px;
+    height: 100vh;
+    margin: 0 auto;
+    padding: 5rem 0px;
+}
+
+form{
+    margin-top: 5rem;
+    display: grid;
+    place-items: center;
+    gap: 1rem;
+}
+
+button{
+    width: 250px;
+    height: 40px;
+    border: none;
+    color: #d65c71;
+    margin-top: 3rem;
+    margin-bottom: 1rem;
+    box-shadow: 0px 5px 20px #d65c71;
+    border-radius: 3px;
+}
+
+::placeholder{
+    color: white;
+}
+
+input{
+    width: 300px;
+    height: 40px;
+    border: none ;
+    border-bottom: 1px solid white;
+    background-color: transparent;
+    outline: none;
+    color: white;
+    text-indent: 5px;
+    font-size: 18px;
+}
+
+.icon{
+    background-color: transparent;
+    border: 2px solid white;
+    border-radius: 50%;
+    color: transparent;
+    margin: 10px;
+}
+
+
+
+
+/*---------------------------------------------*/
+.div1{
+    background: linear-gradient(to bottom, #d65c71, #d65c71);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    color: #fff;
+    width: 500px;
+    height: max-content;
+    margin: 0 auto;
+    padding: 3rem 0px;
+    line-height: 50px;
+}
+
+.form1{
+    margin-top: 5rem;
+    display: grid;
+    place-items: center;
+    gap: 1rem;
+}
+
+.button1{
+    width: 250px;
+    height: 40px;
+    border: none;
+    color: #d65c71;
+    background-color: #fff;
+    margin-top: 3rem;
+    margin-bottom: 1rem;
+    box-shadow: 0px 5px 20px white;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+::placeholder{
+    color: #fff;
+}
+
+input{
+    width: 300px;
+    height: 40px;
+    border: none ;
+    border-bottom: 1px solid #fff;
+    background-color: transparent;
+    outline: none;
+    color: #fff;
+    text-indent: 5px;
+    font-size: 18px;
+}
+
+.icon1{
+    background-color: white;
+    border: 2px solid #fff;
+    border-radius: 50%;
+    color: #d65c71;
+    margin: 10px;
+}

@@ -1,0 +1,279 @@
+/* Navbar & Hero Section Styling */
+.heronav-section{
+    height: 80vh;
+    width: 100%;
+    background-image: linear-gradient(#f7f5f502,#f7f5f504),url(media/pexels-pok-rie-724921\ \(1\).jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat; 
+    position: relative;  
+}
+.hero-txt{
+    height: 60vh;
+    width: 100%;
+    display: grid;
+    align-items: center;
+    justify-content: center;
+}
+.hero-txt h1{
+    color: #fff;
+    font-size: 70px;
+    font-weight: 700;
+}
+div.cart-icon{
+    position: fixed;
+    right: 0;
+    top: 40%;
+    background-color: white !important;
+    padding: 5px 10px;
+    transition: all 0.5s;
+    z-index: 1000;
+    cursor: pointer;
+}
+div.cart-icon:hover{
+    padding: 5px 30px;
+}
+div.cart-icon i{
+    position: relative;
+    color: #000;
+    font-size: 30px;
+    cursor: pointer;
+}
+div.cart-icon i span{
+    position: absolute;
+    background-color: #333;
+    border-radius: 50px;
+    color: #fff;
+    font-size: 12px;
+    right: 0;
+    padding: 0 5px;
+}
+
+@media (max-width:990px) {
+    .hero-txt h1{
+        font-size: 50px;
+    }
+    .hero-txt{
+        height: 60vh;
+        width: 100%;
+        display: grid;
+    }
+    .heronav-section{
+        height: 80vh;
+        width: 100vw;
+        overflow-x: hidden;
+    }
+    body{
+        overflow-x: hidden;
+    }
+}
+
+.category-wrapper2, .category-wrapper3{
+    display: none;
+}
+.category-selector .cat1-btn{
+    outline: none;
+    border: none;
+    border-bottom: 1px solid #000;
+    background-color: #F7F5F6;
+    padding: 10px 20px;
+    font-size: 18px;
+    font-weight: 600;
+}
+.category-selector .cat2-btn{
+    outline: none;
+    border: none;
+    background-color: transparent;
+    padding: 10px 20px;
+}
+.category-selector .cat3-btn{
+    outline: none;
+    border: none;
+    background-color: transparent;
+    padding: 10px 20px;
+}
+.list-drones, .list-laptops, .list-phones{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+.product-img img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.product-img{
+    width: auto;
+    height: 350px;
+    background-color: #F7F5F6;
+    border-radius: 10px;
+}
+.product-wrapper{
+    position: relative;
+    overflow-x: hidden;
+}
+.addtocart-btn{
+    position: absolute;
+    top: 60%;
+    right: 99%;
+    border: none;
+    outline: none;
+    background-color: #000;
+    color: #fff;
+    font-size: 13px;
+    width: 100px;
+    transition: all 1s ease;
+}
+.addtocart-btn:hover{
+    left: 0;
+}
+.productcard1:hover + .addtocart-btn{
+    left: 0;
+}
+.cart-container{
+    position: fixed;
+    top: 0;
+    right: -150%;
+    width: 500px;
+    height: 100vh;
+    background-color: #7396A9;
+    z-index: 10000;
+    padding: 0 20px 0 0;
+    transition: 0.5s;
+}
+.cart-wrapper{
+    height: 92vh;
+    width: 100%;
+    overflow-y: scroll !important;
+}
+.cart-wrapper::-webkit-scrollbar{
+    display: none;
+}
+.cart-container h1{
+    color: goldenrod;
+    font-weight: 100;
+    margin: 0;
+    padding: 0 20px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+}
+.cart-container .checkout{
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 50px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+.cart-container .checkout div{
+    background-color: #fff;
+    width: 100%;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    cursor: pointer;
+}
+.cart-container .checkout div:nth-child(2){
+    background-color: #000;
+    color: #fff;
+}
+.list .item{
+    text-align: center;
+    background-color: #7396A9;
+    width: 200px;
+    padding: 20px;
+    box-shadow: 0 50px 50px grey;
+    letter-spacing: 1px;
+}
+.list .item img{
+    width: 100px;
+}
+.list .item .title{
+    font-weight: 600;
+}
+.list .item .price{
+    margin: 10px;
+}
+.list .item button{
+    margin: 10px 0;
+    background-color: #000;
+    color: #fff;
+    padding: 10px;
+    width: 100%;
+    cursor: pointer;
+    border-radius: 10px;
+    outline: none;
+}
+.listcard li{
+    display: grid;
+    grid-template-columns: 100px repeat(3, 1fr);
+    row-gap: 10px;
+    margin-bottom: 20px;
+}
+.listcard li div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.listcard li img{
+    width: 50px;
+    border-radius: 50%;
+}
+.listcard button{
+    width: auto;
+    background-color: #fff5;
+    border: none;
+    cursor: pointer;
+}
+.listcard .count{
+    margin: 0 10px;
+}
+@media (max-width:500px) {
+    .list-drones, .list-laptops, .list-phones{
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        gap: 20px;
+    }
+}
+@media (min-width: 500px) and (max-width: 991px) {
+    .list-drones, .list-laptops, .list-phones{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+    .cart-container{
+        top: 0;
+        height: 97vh;
+        width: 100vw;
+    }
+    .cart-wrapper{
+        height: 92vh;
+        width: 100%;
+    }
+    .cart-container h1{
+        padding: 0 20px;
+    }
+}
+@media (max-width: 991px) {
+    .cart-container{
+        top: 0;
+        height: 98vh;
+        width: 100vw;
+    }
+    .cart-wrapper{
+        height: 92vh;
+        width: 100%;
+    }
+    .cart-container h1{
+        padding: 0 20px;
+    }
+}
+
+/* Footer Styling */
+footer a{
+    text-decoration: none;
+    color: #fff;
+}

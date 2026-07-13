@@ -1,0 +1,294 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.animate__animated{
+    /* animation-duration: 0.5s; */
+    animation-timing-function: ease-in-out;
+    /* animation-iteration-count: infinite; */
+}
+.nav-item{
+    position: relative;
+}
+.nav-link::after{
+    content: "";
+    position: absolute;
+    height: 3px;
+    left: 0px;
+    bottom: -3px;
+    background-color: #000;
+    border-radius: 10px;
+    width: 0%;
+    transition: .5s;
+}
+.nav-link:hover::after{
+    width: 100%;
+}
+.nav-item .active::after{
+    content: "";
+    position: absolute;
+    height: 3px;
+    left: 0px;
+    bottom: -3px;
+    background-color: #000;
+    border-radius: 10px;
+    width: 100%;
+}
+nav form .shopping .fa{
+    position: relative;
+    font-size: 20px;
+}
+nav form .shopping .fa span{
+    position: absolute;
+    top: -14px;
+    font-size: 10px;
+    border: 2px solid white;
+    left: 15px;
+    border-radius: 40px;
+}
+.current{
+    text-decoration: underline;
+    text-decoration-thickness: 3px;
+    text-underline-offset: 5px;
+}
+.products .item{
+    overflow-x: auto;
+    border: none;
+    border-radius: 0px;
+}
+.item .card-top{
+    position: relative;
+    background-color: #f7f5f6;
+    bottom: 0;
+    /* height: 450px; */
+}
+.products .card .btn{
+    position: absolute;
+    bottom: 10%;
+    border-radius: 0;
+    transform: translateX(-86%);
+    transition: .5s;
+}
+.products .card .btn:hover{
+    transform: translateX(-15%);
+}
+.delivery  .order-card{
+    background: transparent; 
+    border: none;
+    display: grid;
+    grid-template-columns: 7fr 1fr;
+    align-items: center;
+}
+.order-card .btn{
+    border: 1px solid black;
+    border-radius: 0px;
+}
+.order-card .btn:hover{
+    background-color: #000;
+    color: #fff;
+}
+.reviews{
+    background: green;
+    overflow-y: auto;
+    height: 310px;
+}
+.reviews::-webkit-scrollbar{
+    display: none;
+}
+footer .card{
+    background: transparent;
+    border: none;
+    color: #808080;
+}
+.footer .card a,
+.last p{
+    text-decoration: none;
+    color: #808080;
+    transition: .5s;
+}
+.footer .card a:hover,
+.last p:hover{
+    color: #b1b0b0;
+}
+.last .quick a{
+    text-decoration: none;
+    color: #fff;
+    transition: .5s;
+    position: relative;
+}
+.last .quick a::after{
+    content: "";
+    width: 0%;
+    position: absolute;
+    border-radius: 100px;
+    left: 0;
+    bottom: -3px;
+    background-color: #fff;
+    height: 3px;
+    transition: .5s;
+}
+.last .quick a:hover::after{
+    width: 100%;
+}
+.last .quick a:hover{
+    color: #808080;
+}
+.last{
+    display: grid;
+    grid-template-columns: 4fr 1fr;
+}
+.fa-chevron-up{
+    color: #fff;
+    background-color: #808080;
+    position: fixed;
+    bottom: 5%;
+    right: 3%;
+}
+@media (min-width:300px) and (max-width: 767px) {
+    .delivery .order-card{
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+/* cart */
+
+.cart-card{
+    position: fixed;
+    top: 0;
+    width: 50%;
+    left: 100%;
+    height: 100vh;
+    z-index: 9999;
+    background-color: #000;
+    color: #fff;
+    transition: 0.5s;
+    padding: 0 !important;
+    margin: 0 !important;
+}
+.cart-sub-card{
+    background: transparent;
+    border-radius: 0;
+    padding: 10px;
+    position: relative;
+    top: 0;
+    padding: 0 !important;
+    margin: 0 !important;
+}
+.cart-sub-card::-webkit-scrollbar{
+    display: none;
+}
+.cart-sub-card h1{
+    color: #fff;
+    font-weight: 100;
+    margin: 0;
+    padding: 0 10px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+}
+.cart-sub-card .checkout{
+    position: absolute;
+    top: calc(100vh - 70px);
+    width: 100%;
+    height: 70px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+.cart-sub-card .checkout div{
+    background-color: #000;
+    color: #fff;
+    width: 100%;
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    cursor: pointer;
+}
+.cart-card .checkout div:nth-child(2){
+    background-color: #fff;
+    color: #000;
+}
+.switch{
+    left: calc(100% - 50%);
+}
+.listcard{
+    padding: 0 !important;
+    margin: 0 !important;
+    overflow-y: scroll;
+    height: calc(100vh - 27.5vh);
+    box-shadow: inset 0px 1px 20px #3a3a3a,
+    inset -0px -1px 5px #3a3a3a !important;
+}
+.listcard::-webkit-scrollbar{
+    display: none;
+}
+.listcard li{
+    margin-bottom: 20px;
+    list-style: none;
+    padding: 0px 10px;
+    display: flex;
+    color: #f7f5f6;
+    align-items: center;
+    justify-content: space-between;
+}
+.listcard li div{
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    align-items: center;
+}
+.listcard li img{
+    width: 50px;
+    border-radius: 50%;
+}
+.listcard li div button{
+    width: auto;
+    background-color: #fff;
+    color: #000;
+    border: none;
+    font-weight: 900;
+    cursor: pointer;
+    padding: 0px 5px;
+}
+#popup {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    z-index: 10000;
+    justify-content: center;
+    align-items: center;
+    display: none;
+    transition:  0.3s;
+}
+#popup-content {
+    background-color: white;
+    padding: 20px;
+    border-radius: 5px;
+    font-size: 20px;
+}
+.form1{
+    display: none !important;
+}
+@media (min-width:300px) and (max-width:720px) {
+    .cart-card{
+        width: 80%;
+        height: 100vh;
+    }
+    .switch{
+        left: calc(100% - 80%);
+    }
+}
+@media (min-width:300px) and (max-width:991px) {
+    .form1{
+        display: block !important;
+    }
+    .form2{
+        display: none !important;
+    }
+}

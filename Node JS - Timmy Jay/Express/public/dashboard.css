@@ -1,0 +1,144 @@
+*{
+    margin: 0;
+    padding: 0 ;
+    box-sizing: border-box;
+}
+.dash-container{
+    display: flex;
+    width: 100%;
+    height: 100vh;
+    background-color: #000;
+    /* overflow: hidden; */
+}
+.md-sidebar{
+    display: none;
+}
+.lg-sidebar{
+    width: 20%;
+    height: 100%;
+}
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.sidebar-body{
+    height: 500px;
+    margin-top: 10px;
+}
+.main-side{
+    width: 80%;
+    height: 100vh;
+}
+.search input{
+    /* width: 500px; */
+    padding: 5px;
+    color: #fff;
+}
+i.bi-bell{
+    position: relative;
+    font-size: 25px;
+}
+.notification-count{
+    position: absolute;
+    top: 0;
+    right: 0;
+    color: #fff;
+    font-size: 12px;
+    background-color: red;
+    padding:  0 4px 1px 4px !important;
+    border-radius: 50px;
+}
+.dash-content1{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    width: 100%;
+}
+.t-order{
+    background-color: #ff0000c9;
+    padding: 10px 20px;
+    border-radius: 10px;
+}
+.p-order{
+    background-color: #0000ffd8;
+    padding: 10px 20px;
+    border-radius: 10px;
+}
+.f-order{
+    background-color: #daa5209d;
+    padding: 10px 20px;
+    border-radius: 10px;
+}
+.t-earning{
+    background-color: #87cfebce;
+    padding: 10px 20px;
+    border-radius: 10px;
+}
+.t-order p, .p-order p, .f-order p, .t-earning p{
+    color: grey;
+}
+.t-order h4, .p-order h4, .f-order h4, .t-earning h4{
+    color: #fff;
+}
+.dash-content2{
+    width: 100%;
+    padding: 20px;
+    border-radius: 10px;
+}
+.dash-content3{
+    width: 100%;
+    height: fit-content;
+    padding: 20px;
+}
+.dash-table{
+    overflow-y: scroll !important;
+    height: 140px !important;
+}
+.dash-table::-webkit-scrollbar{
+    display: none;
+}
+.table{
+    background-color: #000 !important;
+}
+@media (max-width:900px) {
+    .dash-container{
+        display: flex;
+        flex-direction: column;
+        height: max-content;
+    }
+    .main-side{
+        width: 100%;
+        height: max-content;
+    }
+    .md-sidebar{
+        display: block;
+    }
+    .lg-sidebar{
+        display: none;
+    }
+    .dash-content1{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+        width: 100%;
+    }
+    .t-order{
+        padding: 10px;
+    }
+    .p-order{
+        padding: 10px;
+    }
+    .f-order{
+        padding: 10px;
+    }
+    .t-earning{
+        padding: 10px;
+    }
+    .header input{
+        width: 100px;
+    }
+    .header1 span{
+        font-size: 10px;
+    }
+}

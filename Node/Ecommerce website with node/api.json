@@ -1,0 +1,33 @@
+[
+    {
+        "id": "01",
+        "name": "Top",
+        "price": "$5",
+        "brand": "louis vuiton"
+      
+    },
+    {
+        "id": "02",
+        "name": "Trousers",
+        "price": "$10",
+        "brand": "gucci"
+    },
+    {
+        "id": "03",
+        "name": "watch",
+        "price": "$200",
+        "brand": "Micheal kros"
+    },
+    {
+        "id": "04",
+        "name": "Bag",
+        "price": "$30",
+        "brand": "Denim"
+    },
+    {
+        "id": "05",
+        "name": "Shoe",
+        "price": "$150",
+        "brand": "Nike"
+    }
+]

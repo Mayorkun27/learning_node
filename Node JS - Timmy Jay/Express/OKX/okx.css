@@ -1,0 +1,265 @@
+@media only screen and (max-width: 800px){
+}
+body{
+    background-color: #000
+}
+nav{
+    font-size: 15px;
+    padding: 2px 0 !important;
+}
+button.navbtn1{
+    font-size: 14px;
+    padding: 3px 10px;
+    border-radius: 3px;
+}
+button.navbtn12{
+    font-size: 14px;
+    padding: 3px 10px;
+    border-radius: 3px;
+    background: transparent;
+    border-left: 0;
+}
+button.navbtn2{
+    font-size: 14px;
+    padding: 3px 10px;
+    border-radius: 3px;
+}
+@media only screen and (max-width: 800px){
+    nav.navbar{
+        position: fixed;
+        left: 0;
+        right: 0;
+        background: #000;
+    }
+}
+
+div.herotxt h1{
+    color: #fff;
+    font-size: 3.5em;
+    font-weight: 700;
+    margin: 30px 0;
+}
+div.herotxt input{
+    border: 1px solid #fff;
+    border-radius: 5px;
+    background: transparent;
+    padding: 20px 20px;
+    width: 280px;
+    outline: none;
+}
+div.herotxt input::placeholder{
+    font-size: 20px;
+    font-weight: 500;
+}
+div.herotxt button.herobtn{
+    padding: 20px 20px;
+    width: 150px;
+    border-radius: 100px;
+    font-size: 20px;
+    font-weight: 500;
+    border: none;
+}
+div.herovid{
+    width: 320px;
+    margin-left: auto;
+}
+div.herologo1{
+    width: 120px;
+}
+div.herologo2{
+    width: 150px;
+}
+div.herologo3{
+    width: 70px;
+}
+marquee{
+    background: linear-gradient(to right, #f58f54,#f1507b);
+    color: #fff;
+    font-size: 22px;
+    font-weight: 700;
+    padding: 8px 0;
+    margin-top: 100px;
+}
+@media only screen and (max-width: 800px){
+    div.hero{
+        overflow-x: hidden;
+    }
+    div.herotxt h1{
+        font-size: 2em;
+        text-align: center;
+        margin-top: 100px;
+    }
+    div.heroform{
+        display: grid;
+        gap: 50px;
+        margin: 50px 0;
+    }
+    div.herotxt input{
+        padding: 10px 10px;
+        width: 90vw;
+        margin: 0 auto;
+    }
+    div.herotxt input::placeholder{
+        font-size: 15px;
+    }
+    div.herotxt button.herobtn{
+        padding: 10px 10px;
+        font-size: 15px;
+        margin: 0 auto;
+    }
+    div.herovid{
+        width: 75vw;
+        margin: 0 auto;
+        margin-left: auto;
+    }
+    div.herologo{
+        position: absolute;
+        top: 1090px;
+        padding: 0 20px;
+    }
+    marquee{
+        margin-top: 110px;
+    }
+}
+div.sect1 p{
+    color: #ffffff48;
+}
+@media only screen and (max-width: 800px){
+    div.sect1{
+        overflow-x: hidden;
+    }
+    div.sect1 p{
+        font-size: 15px !important;
+    }
+}
+
+div.sect2img{
+    width: 300px;
+    margin-left: 150px;
+}
+div.sect2txt h1{
+    font-size: 50px;
+}
+div.sect2txt p{
+    font-size: 20px;
+}
+div.sect2btn{
+    border: 1px solid #fff;
+    padding: 2px;
+    width: max-content;
+    border-radius: 100px;
+}
+div.sect2btn button.sect2btn1{
+    padding: 10px 60px;
+    border-radius: 100px;
+    font-size: 23px;
+}
+div.sect2btn button.sect2btn2{
+    padding: 10px 50px;
+    border-radius: 100px;
+    font-size: 23px;
+    background: transparent;
+    color: #fff;
+    border: none;
+}
+div.sect2two{
+    display: none;
+}
+div.sect2three{
+    display: none;
+}
+@media only screen and (max-width: 800px){
+    div.sect2{
+        overflow-x: hidden;
+    }
+    div.sect2row{
+        display: flex;
+        flex-direction: column-reverse;
+    }
+    div.sect2img{
+        width: 70vw;
+        margin: 0 auto;
+    }
+    div.sect2txt h1{
+        font-size: 25px;
+        text-align: center;
+        margin-bottom: 50px;
+        line-height: 2em;
+    }
+    div.sect2txt p{
+        font-size: 15px;
+        text-align: center;
+        margin: 50px 0;
+    }
+    div.sect2btn button.sect2btn1{
+        padding: 15px 37px;
+        border-radius: 100px;
+        font-size: 19px;
+    }
+    div.sect2btn button.sect2btn2{
+        padding: 15px 37px;
+        border-radius: 100px;
+        font-size: 19px;
+    }
+}
+div.lgs h1{
+    font-size: 50px;
+    font-weight: 500;
+    margin-top: 70px;
+}
+div.lgs p{
+    font-size: 22px;
+    margin-bottom: 70px;
+}
+div.sms{
+    display: none;
+}
+div.smsvid{
+    width: 80vw;
+    margin: 0 auto;
+}
+@media only screen and (max-width: 800px){
+    div.sect3{
+        overflow-x: hidden;
+    }
+    div.lgs{
+        display: none;
+    }
+    div.sms{
+        display: block;
+    }
+    div.lgs h1{
+        font-size: 50px;
+        font-weight: 500;
+        margin-top: 70px;
+    }
+    div.lgs p{
+        font-size: 22px;
+        margin-bottom: 70px;
+    }
+}
+
+div.sect4txt h1{
+    font-size: 50px;
+    font-weight: 500;
+}
+div.sect4txt p{
+    font-size: 21px;
+    margin: 25px 0;
+}
+div.sect4txt button{
+    font-size: 19px;
+    font-weight: 500;
+    padding: 20px 50px;
+    border-radius: 100px;
+}
+div.sect4img{
+    height: 140px;
+    position: relative;
+    top: 180px;
+}
+div.sect4vid{
+    width: 380px;
+    height: 350px;
+    margin-top: 130px;
+}

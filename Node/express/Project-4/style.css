@@ -1,0 +1,217 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* .herosection, .filter, .product, .deals, .places, footer{ */
+    /* width: 100%; */
+/* } */
+
+.fa-search{
+    text-align: center;
+    border-radius: 50%;
+}
+
+.hand{
+    width: 20px;
+    height: 20px;
+}
+
+.fa-search,
+.collapse a .btn,
+.card .hero-btn,
+.filter .btn,
+.blog .blog-btn{
+    background-color: #ff4c00;
+    cursor: pointer;
+}
+
+.collapse a .btn:hover,
+.fa-search:hover,
+form .btn:hover,
+.card .hero-btn:hover,
+.filter .btn:hover,
+.blog .blog-btn:hover{
+    background-color: #ff4c00;
+    cursor: pointer;
+}
+
+.plus{
+    background-color: #ff4c00;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.card-btn :first-child,
+.card-btn :first-child:hover{
+    background-color: #303030;
+}
+
+.product{
+    background: linear-gradient(#212529 30%, #fff 10%, #fff 20%);
+}
+
+@media (max-width: 768px) {
+    .product{
+        background: #fff;
+    }
+}
+
+.filter,
+.filter .col .card,
+.pro-row .col .card,
+.deals .col .card,
+.herosection .col .card{
+    border: none;
+}
+
+.col, .card{
+    border: none;
+}
+
+.card-btn{
+    place-items: center;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.prod-text,
+.blog-card{
+    border-radius: 10px;
+    box-shadow: 2px 2px 5px #2a2a2a,
+    -0px -0px 0px #fff;
+}
+
+.pro-row img{
+    transform: translateX(50%) translateY(30%);
+    border-radius: 10px;
+}
+
+.pro-row{
+    /* transform: translateX(5%); */
+}
+
+.deal-detail{
+    background-color:#f5cdbc;
+    border-radius: 10px;
+}
+
+.fa-star{
+    color: #d47600;
+    cursor: pointer;
+}
+
+.deal-opt abbr img{
+    width: 150px;
+    height: 100px;
+    border-radius: 10px;
+    transform: translateX(10%);
+}
+
+.deal-opt .deal-plus{
+    transform: translateX(-50%);
+}
+
+.blog{
+    /* background: linear-gradient(#0accea39, #80808030, #0accea39), url(images/img4.png); */
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.ratings .r-img{
+    border-radius: 50%;
+    background-color: #ff4c00;
+    border: 5px solid #fff;
+    transform: translateY(-50%);
+}
+
+.ratings .test-card{
+    background: #ff4c00;
+    color: #fff;
+}
+
+.ratings .card .card-body{
+    transform: translateY(-20%);
+}
+
+footer li,
+footer a,
+footer .brands{
+    list-style: none;
+    text-decoration: none;
+    color: #fff;
+}
+
+footer .row .col ul li,
+nav .navbar-nav li{
+    position: relative;
+}
+footer .row .col ul a::after,
+nav .navbar-nav li a::after{
+    content: '';
+    height: 3px;
+    border-radius: 100px;
+    width: 0;
+    background: #ff4c00;
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    transition: 0.5s;
+}
+footer .row .col ul a:hover::after,
+nav .navbar-nav li a:hover::after{
+    width: 100%;
+}
+
+.brands i:hover{
+    cursor: pointer;
+    transition: 0.5s;
+    color: #ff4c00;
+}
+
+.shop{
+    border-radius: 50%;
+    background: #ff4d0085;
+    position: fixed;
+    bottom: 3.5rem;
+    right: 4.5rem;
+    transition: rotate 1s;
+    z-index: 10;
+}
+
+.shop:hover{
+    cursor: pointer;
+    rotate: 360deg;
+    background-color: #ff4c00;
+    box-shadow: 0px 5px 5px #303030,
+    -5px -0px 5px #303030;
+}
+
+.cart{
+    background: #ff4c00;
+    color: #fff;
+    box-shadow: -1px -10px 5px #ff4c00;
+    position: fixed;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 10px;
+    top: 12.5%;
+    right: -27%;
+    transition: all .5s linear;
+}
+
+.fa-x{
+    position: relative;
+    left: 90%;
+    cursor: pointer;
+    transition: .2s linear;
+}
+
+.nav-search{
+   height: 30px;
+   outline: none;
+   text-indent: 10px;
+   border-radius: 5px;
+   font-size: 14px;
+   transition: 2s;
+}

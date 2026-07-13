@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aurora Signup</title>
+    <link rel="stylesheet" href="./bootstrap-5.3.3-dist/css/bootstrap.min.css">
+    <!-- <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous"> -->
+    <link rel="stylesheet" href="form.css">
+    <link rel="stylesheet" href="fontawesome-free-6.4.2-web/css/all.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+</head>
+<body>
+
+    <h1 id="loader">
+        Please wait...
+        <span>AURORA</span>
+    </h1>
+    
+   <div class="container-fluid">
+        <div class="row d-flex align-items-center">
+            <div class="col col-lg-6 col-md-12 col-12 imgcol"></div>
+            <div class="col col-lg-6 col-md-12 col-12 formcol">
+                <form action="http://localhost:2700/api/v1/aurora/register" method="post" class="text-light mx-auto d-flex flex-column place-items-center justify-content-center gap-3">
+                    <div class="first w-100" id="formtop">
+                        <h3>Get the full experience🤪.</h3>
+                        <p>Embark on a full and personal experience adventure with us at Aurora by creating an account with us.</p>
+                    </div>
+                    <div class="formbtn d-flex gap-4 mb-2" id="formbtn">
+                        <button class="btn p-0 position-relative text-capitalize text-light log" type="button" onclick="logIn()">login</button>
+                        <button class="btn p-0 position-relative text-capitalize text-light reg current" type="button">register</button>
+                    </div>
+                    <div class="formbody" id="formbody">
+                        <input type="text" placeholder="Full Name" required autocomplete="name" name="Name">
+                        <input type="email" placeholder="E-mail Address" required autocomplete="email" name="Email">
+                        <input type="text" placeholder="Username" required autocomplete="nickname" name="userName">
+                        <input type="tel" placeholder="Phone Number" value="+234" required autocomplete="tel" name="phoneNumber">
+                        <input type="password" placeholder="Password" required name="password">
+                        <button class="btn btn-primary me-3" type="submit">Register</button>
+                    </div>
+                    <div class="formbtom d-flex gap-3 align-items-center text-capitalize" id="formbtom">
+                        <p>or register with</p>
+                        <p class="d-flex gap-3">
+                            <i class="fa fab fa-facebook"></i>
+                            <i class="fa fab fa-google"></i>
+                            <i class="fa fab fa-linkedin"></i>
+                            <i class="fa fab fa-x-twitter"></i>
+                        </p>
+                    </div>
+                </form>
+            </div>
+        </div>
+   </div>
+
+    <script src="form.js"></script>
+    <script src="bootstrap-5.3.3-dist/js/bootstrap.bundle.min.js"></script>
+     <!-- <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script> -->
+</body>
+</html>
